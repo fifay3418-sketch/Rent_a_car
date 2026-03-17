@@ -159,13 +159,13 @@ const Home = () => {
   };
 
   const locationOptions = [
-    { label: 'ประวัติศาสตร์', type: 'header' },
-    { label: 'เมืองเมลเบิร์น', icon: '🏬' },
-    { label: 'สถานียอดนิยม', type: 'header' },
-    { label: 'สนามบินมิวินิก', icon: '✈️' },
-    { label: 'สนามบินนานาชาติเชียงใหม่', icon: '✈️' },
-    { label: 'สนามบินนานาชาติภูเก็ต', icon: '✈️' },
-    { label: 'กรุงเทพฯ', icon: '🏙️' },
+    { label: 'จุดรับรถ', type: 'header' },
+    { label: 'จุดรับรถ หัวหิน', icon: '🚗' },
+    { label: 'กรุงเทพ', icon: '🏙️' },
+    { label: 'สนามบิน', type: 'header' },
+    { label: 'สนามบินสุวรรณภูมิ', icon: '✈️' },
+    { label: 'สนามบินดอนเมือง', icon: '✈️' },
+    { label: 'สนามบินภูเก็ต', icon: '✈️' },
   ];
 
 

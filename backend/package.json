@@ -1,12 +1,12 @@
 {
   "name": "backend",
   "version": "1.0.0",
-  "description": "- ใช้ Node.js + Express\n- เชื่อมต่อ MySQL\n- รองรับ JWT Auth (Admin/User)\n- API: จัดการรถ, การจอง, รายงาน, อัปโหลด/ตรวจสอบเอกสาร, แจ้งเตือน\n- รองรับ S3 สำหรับไฟล์",
-  "main": "index.js",
+  "description": "Car rental backend API",
+  "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "postinstall": "cd ../frontend && npm install --legacy-peer-deps && npm run build",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "cd ../frontend && npm install --legacy-peer-deps && npm run build",
+    "postinstall": "npm run build"
   },
   "dependencies": {
     "aws-sdk": "^2.1692.0",
@@ -21,8 +21,5 @@
     "mysql2": "^3.15.1",
     "node-fetch": "^3.3.2",
     "pg": "^8.16.3"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC"
+  }
 }

@@ -147,6 +147,10 @@
   margin-top: 12px;
 }
 
+.booking-location {
+  position: relative;
+}
+
 .booking-field {
   display: flex;
   flex-direction: column;
@@ -353,6 +357,8 @@
   overflow-x: hidden;
   backdrop-filter: blur(5px);
   animation: dropdown-pop 200ms ease;
+  min-width: 260px;
+  margin-top: 8px;
 }
 
 @keyframes dropdown-pop {
